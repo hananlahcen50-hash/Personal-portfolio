@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar-nav{
+    margin-left: 250px;
+    font-size: small;
+    font-weight: 600;
+}
+.navbar-brand{
+    margin-left: 110px;
+}
+.row{
+    margin-top: 110px !important;
+}
+.image01{
+    height: 310px;
+}
+.image02{
+    height: 270px;
+}
+.modals{
+    margin-left: 30px;
+}
+.image03{
+    height: 1200px;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+ footer{
+    padding: 5px;
+}
+
+

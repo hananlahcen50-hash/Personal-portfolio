@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.a{
+    text-decoration: none;
+    float: right;
+}
+.a2{
+    text-decoration: none;
+}
+.logo-sopovia{
+    display: block;
+    margin: auto;
+    width: 200px;
+    margin-bottom: 10px;
+}
+.page-center{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.page-center2{
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.title{
+    display: flex;
+    justify-content: center;
+}
+.pr{
+    display: inline;
+}
+.p-and-a{
+    display: flex;
+    justify-content: center;
+}
