@@ -17,8 +17,12 @@ header {
     justify-content: space-between;
     align-items: center;
     margin: 2rem auto;
-    padding: 0 0.5rem;
+    padding: 0 0.2rem;
     max-width: 1200px;
+}
+.logo{
+    height: 100px;
+    display: block;
 }
 .navigation ul{
     display: flex;
